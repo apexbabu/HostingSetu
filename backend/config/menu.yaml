@@ -1,0 +1,68 @@
+- title: Hosting Solutions
+  submenus:
+    - group: Shared Hosting
+      items:
+        - name: Shared Linux Hosting
+          link: /hosting/shared-linux
+        - name: Shared Windows Hosting
+          link: /hosting/shared-windows
+    - group: Reseller Hosting
+      items:
+        - name: Linux Reseller Hosting
+          link: /hosting/reseller-linux
+        - name: Windows Reseller Hosting
+          link: /hosting/reseller-windows
+    - group: Cloud & Servers
+      items:
+        - name: Cloud Hosting
+          link: /hosting/cloud
+        - name: VPS Server
+          link: /hosting/vps
+        - name: Dedicated Server
+          link: /hosting/dedicated
+- title: Cloud Platforms
+  items:
+    - name: Amazon (AWS)
+      link: /cloud/aws
+    - name: Microsoft Azure
+      link: /cloud/azure
+    - name: Google Cloud (GCP)
+      link: /cloud/gcp
+    - name: Alibaba Cloud
+      link: /cloud/alibaba
+- title: Email & Messaging
+  submenus:
+    - group: Email Hosting & Services
+      items:
+        - name: Email Hosting
+          link: /email/hosting
+        - name: Transactional Email
+          link: /email/transactional
+        - name: Bulk Email
+          link: /email/bulk
+        - name: SMTP Servers
+          link: /email/smtp
+    - group: Mail Platforms
+      items:
+        - name: Google Workspace
+          link: /email/google-workspace
+        - name: Microsoft 365
+          link: /email/office365
+        - name: Zoho Mail
+          link: /email/zoho
+- title: Infrastructure & Security
+  submenus:
+    - group: Security & CDN
+      items:
+        - name: SSL Certificates
+          link: /security/ssl
+        - name: Premium DNS
+          link: /security/dns
+        - name: CDN Providers
+          link: /infrastructure/cdn
+    - group: Backup & Monitoring
+      items:
+        - name: Backup Solutions
+          link: /backup/solutions
+        - name: NewRelic Monitoring
+          link: /monitoring/newrelic
